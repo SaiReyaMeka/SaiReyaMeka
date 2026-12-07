@@ -31,20 +31,6 @@ I'm an M.S. Computational Life Sciences student at Arizona State University inte
 * Statistical Analysis
 * Data Visualization
 
-## Selected Projects
-
-### Genomic GC Content and Thermal Adaptation in Prokaryotes
-
-Python-based analysis of bacterial and archaeal genomes to investigate relationships between genomic GC content and optimal growth temperature.
-
-### Comparative Proteome Analysis Across Evolutionary Lineages
-
-Statistical analysis of proteome datasets to compare protein length distributions and amino acid composition across species.
-
-### Molecular Cloning and Mammalian Expression of RNase H2A
-
-Constructed and validated HaloEGFP-tagged plasmids using molecular cloning techniques and evaluated protein expression in mammalian cells.
-
 ## Education
 
 **Arizona State University**
