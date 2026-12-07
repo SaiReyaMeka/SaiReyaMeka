@@ -42,9 +42,6 @@ RNA-seq analysis of sex-biased gene expression in *D. pulex* using R.
 ### [Genomic GC Content and Thermal Adaptation in Prokaryotes](https://github.com/SaiReyaMeka/prokaryotic-gc-content-analysis)
 Python analysis of bacterial and archaeal genomes testing the relationship between genomic GC content and optimal growth temperature.
 
-### Comparative Proteome Analysis Across Evolutionary Lineages
-Statistical comparison of protein length distributions and amino acid composition across species.
-
 **Currently working on:** comparative genomics of testis-specific genes across *Daphnia* species (dN/dS analysis, spring 2027).
 
 ## Education
